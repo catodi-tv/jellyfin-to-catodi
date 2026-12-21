@@ -1,0 +1,12 @@
+{
+  "name": "jellyfin-to-catodi",
+  "description": "Moves people's watch state, lists, playlists and music favourites from a Jellyfin server to Catodi and Catodi Music",
+  "private": true,
+  "license": "AGPL-3.0-or-later",
+  "type": "module",
+  "scripts": {
+    "export": "bun index.ts",
+    "test": "bun test",
+    "e2e": "bun e2e/run.ts"
+  }
+}

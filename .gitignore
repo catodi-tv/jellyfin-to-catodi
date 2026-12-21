@@ -1,0 +1,7 @@
+# The API key and the e-mails
+.local/
+# Exports hold what people watched
+*.json
+!package.json
+*.unmatched.txt
+node_modules/
